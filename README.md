@@ -1,10 +1,3 @@
-mobius
-======
+# ⚠️ This Repository Has Moved
 
-3D utilities for PhET simulations
-
-Third-Party Dependencies
-=============
-
-This repository uses third-party libraries. Those libraries and their licenses are available
-in: https://github.com/phetsims/sherpa.
+mobius is now part of the [SceneryStack monorepo](https://github.com/scenerystack/scenerystack).
